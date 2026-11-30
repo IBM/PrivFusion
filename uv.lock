@@ -3,10 +3,10 @@ revision = 5
 requires-python = ">=3.11.5, <3.14"
 resolution-markers = [
     "python_full_version >= '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'win32'",
     "python_full_version >= '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version >= '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 
@@ -1763,7 +1763,7 @@ wheels = [
 
 [[package]]
 name = "langchain-litellm"
-version = "0.11.2"
+version = "0.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -1772,9 +1772,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7e/d4/80d721c9d42ea83553b44f36fa650101d93b4bb3d65fd24428c47de39a6c/langchain_litellm-0.11.2.tar.gz", hash = "sha256:40d5ac594563fdc5a83364415987a4fe246cff3e78263e3650a08adc8103e1e7", size = 446826, upload-time = "2026-10-25T18:07:19.912Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5c/97/eaf503ff51aef60fc6aea6099283b9dd453ee3f37d89fac4a08f75017c40/langchain_litellm-0.12.0.tar.gz", hash = "sha256:fbd2066d4881addcbbd1f6bb1326f2b7f2ed59a988442810bdddd7c048d51fa9", size = 563741, upload-time = "2026-11-29T23:31:50.706Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/67/9b/0a486f92764cd4721ad4b192f60ef901d32b53389082a3402622c321325b/langchain_litellm-0.11.2-py3-none-any.whl", hash = "sha256:ef867d43645a09a440834921d5556ea1e51ac734123e8447cec7ea36e48a74dd", size = 50274, upload-time = "2026-10-25T18:07:18.664Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/9d/5e7bd65aeaa99c7ef1e887f86f295eb2e77c14c47ad8cf11a61a92661c3e/langchain_litellm-0.12.0-py3-none-any.whl", hash = "sha256:622c15f66173f3a8354c68f347ed02bb023b0c2a5375537e5bef34780f1d7c4e", size = 59303, upload-time = "2026-11-29T23:31:49.634Z" },
 ]
 
 [[package]]
@@ -2785,7 +2785,7 @@ requires-dist = [
     { name = "jupyter-server", marker = "extra == 'dev'", specifier = "==2.21.1" },
     { name = "kagglehub", specifier = "==1.0.3" },
     { name = "langchain-core", specifier = ">=1.6.4" },
-    { name = "langchain-litellm", specifier = "==0.11.2" },
+    { name = "langchain-litellm", specifier = "==0.12.0" },
     { name = "langchain-ollama", specifier = ">=1.1.0" },
     { name = "langgraph", specifier = ">=1.2.12" },
     { name = "notebook", marker = "extra == 'dev'", specifier = "==7.6.5" },
