@@ -42,7 +42,7 @@ dependencies = [
     # "ibm-watsonx-ai>=1.7.2",
     "tabulate==0.10.0",
     "tenacity==9.2.1",
-    "termcolor==3.3.0",
+    "termcolor==3.4.0",
     "ucimlrepo==0.0.7",
     "kagglehub==1.0.3",
     "jsonschema==4.26.0",
